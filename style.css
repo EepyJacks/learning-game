@@ -1,0 +1,225 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* App container */
+.app {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Buttons */
+button {
+  margin: 10px 5px;
+  padding: 12px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+/* Button hover effect */
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* Specific buttons */
+#playWord {
+  background: #4facfe;
+  color: white;
+}
+
+#checkAnswer {
+  background: #43e97b;
+  color: white;
+}
+
+/* Input */
+input {
+  width: 90%;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  outline: none;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Feedback text */
+.feedback {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Success */
+.correct {
+  color: #2ecc71;
+}
+
+/* Error */
+.wrong {
+  color: #e74c3c;
+}
+
+/* Score + streak */
+#score, #streak {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Choice buttons container */
+#choices {
+  margin-top: 15px;
+}
+
+/* Individual choice buttons */
+.choice-btn {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #ffd166;
+}
+
+.choice-btn:hover {
+  transform: scale(1.03);
+}
+
+#character {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 60px;
+  position: relative;
+}
+
+.item {
+  font-size: 30px;
+  position: absolute;
+}
+
+#hat {
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#stickers {
+  top: 20px;
+  left: 10px;
+}
+
+#rainbow {
+  top: 20px;
+  right: 10px;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.unlock-pop {
+  animation: pop 0.4s ease-out;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.xp-container {
+  width: 100%;
+  height: 14px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+  position: relative;
+  z-index: 1; /* keeps it below overlays */
+}
+
+.xp-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4caf50, #8bc34a);
+  transition: width 0.3s ease;
+}
+
+.win-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.win-box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.win-screen {
+  pointer-events: all;
+}
+
+.win-screen.hidden {
+  display: none;
+  pointer-events: none;
+}
+
+.app {
+  position: relative;
+  z-index: 2;
+}

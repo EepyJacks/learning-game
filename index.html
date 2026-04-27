@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Spellingsspel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <h1>Spellingsspel 🎮</h1>
+
+  <button id="playWord">🔊 Luister</button>
+  <button id="toggleMode">🎮 Wissel spelmodus</button>
+
+  <div id="multipleChoice" class="hidden">
+    <div id="choices"></div>
+  </div>
+
+  <input 
+    type="text" 
+    id="answerInput" 
+    placeholder="Typ het woord..." 
+    autocomplete="off"
+  />
+
+  <button id="checkAnswer">Controleer</button>
+
+  <p id="feedback" class="feedback"></p>
+  <p id="score">Score: 0</p>
+  <p id="streak">Streak: 0</p>
+  <p id="points">Punten: 0</p>
+  <p id="rewards">Verzamelingen: geen</p>
+  <p id="level">Level: 1</p>
+
+
+  <div class="xp-container">
+    <div id="xpFill" class="xp-fill"></div>
+  </div>
+
+  <div id="character">
+    <div id="avatar">🙂</div>
+    <div id="hat" class="item hidden">🎩</div>
+    <div id="stickers" class="item hidden">⭐</div>
+    <div id="rainbow" class="item hidden">🌈</div>
+  </div>
+</div>
+  
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
